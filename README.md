@@ -98,7 +98,7 @@ Before running the script, update the image and output paths inside `build_portr
 Then run:
 
 ```bash
-build_portrait_data.py
+python build_portrait_data.py
 ```
 
 This generates the updated `portrait-data.js` file.
